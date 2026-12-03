@@ -1,54 +1,51 @@
-<!DOCTYPE html>
-<html lang="ro">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Despre | Aero Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
+<!DOCTYPE html>                                <!-- spune browserului ca e un document HTML5 -->
+<html lang="ro">                               <!-- inceputul paginii; limba paginii este romana -->
+<head>                                         <!-- informatii despre pagina (nu se vad pe ecran) -->
+  <meta charset="UTF-8">                       <!-- codificarea textului -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- pagina se adapteaza la telefon -->
+  <title>Despre | Aero Portfolio</title>       <!-- textul din tab-ul browserului -->
+  <link rel="stylesheet" href="css/style.css"> <!-- acelasi fisier CSS extern ca la toate paginile -->
 </head>
 <body>
 
-  <div class="window">
+  <div class="fereastra">                      <!-- chenarul de sticla -->
 
-    <!-- ========== ANTET ========== -->
+    <!-- ===================== ANTET (la fel pe toate paginile) ===================== -->
     <header>
-      <div class="title-bar">
-        <h1 class="site-name">Aero Portfolio Maculetchi Artiom</h1>
-        <div class="window-buttons">
+      <div class="bara-titlu">                 <!-- bara de titlu -->
+        <h1>Aero Portfolio Maculetchi Artiom</h1>
+        <div class="butoane-fereastra">        <!-- butoanele decorative - □ X -->
           <span>&#8211;</span>
           <span>&#9633;</span>
-          <span class="btn-close">&#10005;</span>
+          <span class="inchide">&#10005;</span>
         </div>
       </div>
 
-      <div class="toolbar">
-        <a class="round-btn" href="index.html" title="Pagina anterioara">&#8592;</a>
-        <a class="round-btn" href="galerie.html" title="Pagina urmatoare">&#8594;</a>
-        <div class="address-bar">Portofoliu > Despre</div>
-        <div class="search-box">Cauta <span><img class="ico" src="images/icons/viewmag.png" alt=""></span></div>
+      <div class="bara-adresa">                <!-- sagetile si adresa -->
+        <a class="buton-rotund" href="index.html" title="Pagina anterioara">&#8592;</a>   <!-- inapoi la Acasa -->
+        <a class="buton-rotund" href="galerie.html" title="Pagina urmatoare">&#8594;</a>  <!-- inainte la Galerie -->
+        <div class="adresa">Portofoliu &gt; Despre</div>
       </div>
 
-      <p class="favorites"><img class="ico" src="images/icons/clock.png" alt=""> Vizitate recent &nbsp; <img class="ico" src="images/icons/bookmark.png" alt=""> Marcaje &nbsp; <img class="ico" src="images/icons/laptop_battery.png" alt=""> Salvari rapide</p>
-
-      <nav class="tabs">
+      <nav class="meniu">                      <!-- meniul de navigare -->
         <ul>
           <li><a href="index.html"><img class="ico" src="images/icons/kfm_home.png" alt=""> Acasa</a></li>
-          <li><a href="despre.html" class="active"><img class="ico" src="images/icons/kuser.png" alt=""> Despre</a></li>
+          <li><a href="despre.html" class="activ"><img class="ico" src="images/icons/kuser.png" alt=""> Despre</a></li> <!-- pagina curenta -->
           <li><a href="galerie.html"><img class="ico" src="images/icons/kview.png" alt=""> Galerie</a></li>
           <li><a href="contact.html"><img class="ico" src="images/icons/email.png" alt=""> Contact</a></li>
         </ul>
       </nav>
     </header>
 
-    <div class="layout">
+    <div class="pagina">                       <!-- zona alba: bara laterala + continut -->
 
-      <!-- ========== BARA LATERALA ========== -->
-      <aside class="sidebar">
+      <!-- ===================== BARA LATERALA (la fel pe toate paginile) ===================== -->
+      <aside class="bara-laterala">
         <img class="avatar" src="images/avatar.jpg" alt="Avatar de profil">
-        <h2 class="profile-name">Artiom Maculetchi</h2>
-        <p class="profile-role">Junior Software Developer</p>
-        <ul class="status-list">
-          <li><img class="ico" src="images/icons/apply.png" alt=""> status: <span class="green">caut job part-time</span></li>
+        <h2>Artiom Maculetchi</h2>
+        <p class="rol">Junior Software Developer</p>
+        <ul class="lista-status">
+          <li><img class="ico" src="images/icons/apply.png" alt=""> status: <span class="verde">caut job part-time</span></li>
           <li><img class="ico" src="images/icons/database.png" alt=""> C# · SQL · HTML/CSS</li>
           <li><img class="ico" src="images/icons/locale.png" alt=""> invat limba japoneza</li>
           <li><img class="ico" src="images/icons/kworldclock.png" alt=""> Chisinau, Moldova</li>
@@ -60,81 +57,78 @@
         </div>
       </aside>
 
-      <!-- ========== CONTINUTUL PRINCIPAL ========== -->
-      <main class="content">
-        <h2 class="page-title">Despre mine</h2>
+      <!-- ===================== CONTINUTUL PAGINII ===================== -->
+      <main class="continut">
+        <h2>Despre mine</h2>                   <!-- titlul paginii -->
 
+        <!-- Sectiunea 1: cine sunt (3 paragrafe + o imagine) -->
         <section>
           <h3><img class="ico" src="images/icons/kuser.png" alt=""> Cine sunt</h3>
-          <img class="side-img" src="images/japan.jpg" alt="Muntele, soarele si o poarta torii">
-          <p>
+          <img class="imagine-mare" src="images/japan.jpg" alt="Poarta torii rosie langa un lac"> <!-- imagine -->
+          <p>                                  <!-- paragraful 1 -->
             Studiez la <strong>CEEF</strong>, specialitatea
-            <span class="hl">Programarea si testarea produselor program</span>. Am cunostinte de baza in dezvoltarea
+            <span class="verde">Programarea si testarea produselor program</span>. Am cunostinte de baza in dezvoltarea
             aplicatiilor, in proiectarea bazelor de date relationale si in crearea paginilor web.
           </p>
-          <p>
+          <p>                                  <!-- paragraful 2 -->
             Imi place sa lucrez atat la partea „din spate” a unei aplicatii (baze de date, API-uri), cat si la partea
             vizibila - interfata. De aceea ma atrag frontend-ul si designul UI/UX. Prefer proiectele pe care le pot
             duce la capat cu nivelul meu actual, dar care ma obliga sa invat ceva nou.
           </p>
-          <p>
+          <p>                                  <!-- paragraful 3 -->
             In afara programarii, ma pasioneaza Japonia, limbile straine, sportul si cultura alternativa.
           </p>
         </section>
 
-        <!-- Tabel: competente tehnice -->
+        <!-- Sectiunea 2: tabel cu competente -->
         <section>
           <h3><img class="ico" src="images/icons/package_settings.png" alt=""> Competente tehnice</h3>
-          <div class="table-wrap">
-            <table class="table">
-              <thead>
-                <tr><th>Tehnologie</th><th>Nivel</th><th>Unde am folosit-o</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>C# / .NET, Windows Forms</td><td>Incepator</td><td>Beauty Salon, aplicatii scolare</td></tr>
-                <tr><td>SQL / MySQL</td><td>Incepator spre intermediar</td><td>Baze de date relationale</td></tr>
-                <tr><td>API, JWT, Swagger</td><td>Experienta de proiect</td><td>EmployeeAPI</td></tr>
-                <tr><td>HTML / CSS</td><td>Cunostinte de baza</td><td>Acest site</td></tr>
-                <tr><td>C++</td><td>Cunostinte de baza</td><td>Exercitii de algoritmica</td></tr>
-                <tr><td>Git / GitHub</td><td>Cunostinte de baza</td><td>GitHub Classroom</td></tr>
-              </tbody>
-            </table>
-          </div>
+          <table>                              <!-- table = tabel -->
+            <thead>                            <!-- thead = capul tabelului -->
+              <tr><th>Tehnologie</th><th>Nivel</th><th>Unde am folosit-o</th></tr> <!-- tr = rand, th = celula de titlu -->
+            </thead>
+            <tbody>                            <!-- tbody = corpul tabelului -->
+              <tr><td>C# / .NET, Windows Forms</td><td>Incepator</td><td>Beauty Salon, aplicatii scolare</td></tr> <!-- td = celula obisnuita -->
+              <tr><td>SQL / MySQL</td><td>Incepator spre intermediar</td><td>Baze de date relationale</td></tr>
+              <tr><td>API, JWT, Swagger</td><td>Experienta de proiect</td><td>EmployeeAPI</td></tr>
+              <tr><td>HTML / CSS</td><td>Cunostinte de baza</td><td>Acest site</td></tr>
+              <tr><td>C++</td><td>Cunostinte de baza</td><td>Exercitii de algoritmica</td></tr>
+              <tr><td>Git / GitHub</td><td>Cunostinte de baza</td><td>GitHub Classroom</td></tr>
+            </tbody>
+          </table>
           <p>Lucrez in <strong>Visual Studio</strong> si <strong>VS Code</strong>, testez cu <strong>xUnit</strong> si administrez baze de date in <strong>MySQL Workbench</strong> si <strong>phpMyAdmin</strong>.</p>
         </section>
 
-        <!-- Tabel: limbi straine -->
+        <!-- Sectiunea 3: tabel cu limbi -->
         <section>
           <h3><img class="ico" src="images/icons/locale.png" alt=""> Limbi vorbite</h3>
-          <div class="table-wrap">
-            <table class="table">
-              <thead>
-                <tr><th>Limba</th><th>Nivel</th><th>La ce lucrez</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>Romana</td><td>Limba materna</td><td>–</td></tr>
-                <tr><td>Engleza</td><td>Avansat (C1)</td><td>Cambridge B2 First, speaking, phrasal verbs</td></tr>
-                <tr><td>Rusa</td><td>Incepator</td><td>Vocabular si conversatie</td></tr>
-                <tr><td>Japoneza</td><td>Incepator</td><td>Hiragana, katakana, kanji, particule</td></tr>
-              </tbody>
-            </table>
-          </div>
+          <table>
+            <thead>
+              <tr><th>Limba</th><th>Nivel</th><th>La ce lucrez</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Romana</td><td>Limba materna</td><td>-</td></tr>
+              <tr><td>Engleza</td><td>Avansat (C1)</td><td>Cambridge B2 First, speaking, phrasal verbs</td></tr>
+              <tr><td>Rusa</td><td>Incepator</td><td>Vocabular si conversatie</td></tr>
+              <tr><td>Japoneza</td><td>Incepator</td><td>Hiragana, katakana, kanji, particule</td></tr>
+            </tbody>
+          </table>
         </section>
 
-        <!-- Liste: interese -->
+        <!-- Sectiunea 4: interese, 4 casete cu liste neordonate -->
         <section>
           <h3><img class="ico" src="images/icons/package_toys.png" alt=""> Interese</h3>
-          <div class="interest-grid">
-            <div class="interest-box">
+          <div class="grila-2">                <!-- grila cu 2 coloane -->
+            <div class="caseta">
               <h4>Tehnologie</h4>
-              <ul>
-                <li>Frontend si UI/UX</li>
+              <ul>                             <!-- ul = lista neordonata (cu buline) -->
+                <li>Frontend si UI/UX</li>      <!-- li = un element din lista -->
                 <li>Baze de date si API-uri</li>
                 <li>Testarea software</li>
                 <li>Securitate cibernetica si retele</li>
               </ul>
             </div>
-            <div class="interest-box">
+            <div class="caseta">
               <h4>Japonia</h4>
               <ul>
                 <li>Limba si cultura japoneza</li>
@@ -143,7 +137,7 @@
                 <li>Studio Ghibli si anime</li>
               </ul>
             </div>
-            <div class="interest-box">
+            <div class="caseta">
               <h4>Sport</h4>
               <ul>
                 <li>Calisthenics (handstand, tractiuni)</li>
@@ -152,7 +146,7 @@
                 <li>Alergare si flexibilitate</li>
               </ul>
             </div>
-            <div class="interest-box">
+            <div class="caseta">
               <h4>Stil si altele</h4>
               <ul>
                 <li>Moda goth si Y2K</li>
@@ -164,46 +158,44 @@
           </div>
         </section>
 
-        <!-- Lista ordonata: obiective -->
+        <!-- Sectiunea 5: lista ordonata cu obiective -->
         <section>
           <h3><img class="ico" src="images/icons/kalarm.png" alt=""> Obiectivele mele</h3>
-          <ol class="goal-list">
-            <li>Sa obtin certificarea <strong>IT Specialist – Databases</strong>.</li>
+          <ol>                                 <!-- ol = lista ordonata (numerotata 1, 2, 3...) -->
+            <li>Sa obtin certificarea <strong>IT Specialist - Databases</strong>.</li>
             <li>Sa gasesc un job part-time in IT, in Chisinau.</li>
             <li>Sa construiesc un portofoliu de proiecte proprii.</li>
             <li>Sa studiez la o universitate din Japonia.</li>
           </ol>
         </section>
 
-        <!-- Tabel: certificari -->
+        <!-- Sectiunea 6: tabel cu certificari -->
         <section>
           <h3><img class="ico" src="images/icons/tutorials.png" alt=""> Certificari si realizari</h3>
-          <div class="table-wrap">
-            <table class="table">
-              <thead>
-                <tr><th>Calificare / realizare</th><th>Situatie</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>Studii de programare si testare software</td><td><span class="badge progress">In desfasurare</span></td></tr>
-                <tr><td>FLEX Moldova</td><td><span class="badge done">Semifinalist</span></td></tr>
-                <tr><td>Certiport IT Specialist – Databases</td><td><span class="badge progress">In pregatire</span></td></tr>
-                <tr><td>Certiport IT Specialist – Python</td><td><span class="badge planned">Planificat</span></td></tr>
-                <tr><td>Certiport IT Specialist – Networking</td><td><span class="badge planned">Planificat</span></td></tr>
-              </tbody>
-            </table>
-          </div>
+          <table>
+            <thead>
+              <tr><th>Calificare / realizare</th><th>Situatie</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Studii de programare si testare software</td><td><span class="eticheta">In desfasurare</span></td></tr>
+              <tr><td>FLEX Moldova</td><td><span class="eticheta">Semifinalist</span></td></tr>
+              <tr><td>Certiport IT Specialist - Databases</td><td><span class="eticheta">In pregatire</span></td></tr>
+              <tr><td>Certiport IT Specialist - Python</td><td><span class="eticheta">Planificat</span></td></tr>
+              <tr><td>Certiport IT Specialist - Networking</td><td><span class="eticheta">Planificat</span></td></tr>
+            </tbody>
+          </table>
         </section>
       </main>
 
     </div>
 
-    <!-- ========== SUBSOL ========== -->
-    <footer class="footer">
-      <img class="os-logo" src="images/icons/browser.png" alt="Glob pamantesc">
-      <img class="os-logo" src="images/win7.png" alt="Logo Windows 7">
-      <a class="glossy-btn" href="despre.html">Despre mine</a>
-      <a class="glossy-btn green" href="galerie.html">Proiecte</a>
-      <div class="tray">^  <img class="ico" src="images/icons/wifi.png" alt=""> <img class="ico" src="images/icons/cloud.png" alt=""> <span>RO</span></div>
+    <!-- ===================== SUBSOL (la fel pe toate paginile) ===================== -->
+    <footer class="subsol">
+      <img class="logo" src="images/icons/browser.png" alt="Glob pamantesc">
+      <img class="logo" src="images/win7.png" alt="Logo Windows 7">
+      <a class="buton" href="despre.html">Despre mine</a>
+      <a class="buton buton-verde" href="galerie.html">Proiecte</a>
+      <div class="tava">^ <img class="ico" src="images/icons/wifi.png" alt=""> <img class="ico" src="images/icons/cloud.png" alt=""> RO</div>
       <p class="copyright">© 2026 Artiom Maculetchi · Realizat cu HTML si CSS</p>
     </footer>
 

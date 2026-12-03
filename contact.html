@@ -1,54 +1,51 @@
-<!DOCTYPE html>
-<html lang="ro">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Aero Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
+<!DOCTYPE html>                                <!-- spune browserului ca e un document HTML5 -->
+<html lang="ro">                               <!-- inceputul paginii; limba paginii este romana -->
+<head>                                         <!-- informatii despre pagina (nu se vad pe ecran) -->
+  <meta charset="UTF-8">                       <!-- codificarea textului -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- pagina se adapteaza la telefon -->
+  <title>Contact | Aero Portfolio</title>      <!-- textul din tab-ul browserului -->
+  <link rel="stylesheet" href="css/style.css"> <!-- acelasi fisier CSS extern ca la toate paginile -->
 </head>
 <body>
 
-  <div class="window">
+  <div class="fereastra">                      <!-- chenarul de sticla -->
 
-    <!-- ========== ANTET ========== -->
+    <!-- ===================== ANTET (la fel pe toate paginile) ===================== -->
     <header>
-      <div class="title-bar">
-        <h1 class="site-name">Aero Portfolio Maculetchi Artiom</h1>
-        <div class="window-buttons">
+      <div class="bara-titlu">
+        <h1>Aero Portfolio Maculetchi Artiom</h1>
+        <div class="butoane-fereastra">
           <span>&#8211;</span>
           <span>&#9633;</span>
-          <span class="btn-close">&#10005;</span>
+          <span class="inchide">&#10005;</span>
         </div>
       </div>
 
-      <div class="toolbar">
-        <a class="round-btn" href="galerie.html" title="Pagina anterioara">&#8592;</a>
-        <a class="round-btn" href="index.html" title="Pagina urmatoare">&#8594;</a>
-        <div class="address-bar">Portofoliu > Contact</div>
-        <div class="search-box">Cauta <span><img class="ico" src="images/icons/viewmag.png" alt=""></span></div>
+      <div class="bara-adresa">
+        <a class="buton-rotund" href="galerie.html" title="Pagina anterioara">&#8592;</a> <!-- inapoi la Galerie -->
+        <a class="buton-rotund" href="index.html" title="Pagina urmatoare">&#8594;</a>   <!-- inainte la Acasa -->
+        <div class="adresa">Portofoliu &gt; Contact</div>
       </div>
 
-      <p class="favorites"><img class="ico" src="images/icons/clock.png" alt=""> Vizitate recent &nbsp; <img class="ico" src="images/icons/bookmark.png" alt=""> Marcaje &nbsp; <img class="ico" src="images/icons/laptop_battery.png" alt=""> Salvari rapide</p>
-
-      <nav class="tabs">
+      <nav class="meniu">
         <ul>
           <li><a href="index.html"><img class="ico" src="images/icons/kfm_home.png" alt=""> Acasa</a></li>
           <li><a href="despre.html"><img class="ico" src="images/icons/kuser.png" alt=""> Despre</a></li>
           <li><a href="galerie.html"><img class="ico" src="images/icons/kview.png" alt=""> Galerie</a></li>
-          <li><a href="contact.html" class="active"><img class="ico" src="images/icons/email.png" alt=""> Contact</a></li>
+          <li><a href="contact.html" class="activ"><img class="ico" src="images/icons/email.png" alt=""> Contact</a></li> <!-- pagina curenta -->
         </ul>
       </nav>
     </header>
 
-    <div class="layout">
+    <div class="pagina">
 
-      <!-- ========== BARA LATERALA ========== -->
-      <aside class="sidebar">
+      <!-- ===================== BARA LATERALA (la fel pe toate paginile) ===================== -->
+      <aside class="bara-laterala">
         <img class="avatar" src="images/avatar.jpg" alt="Avatar de profil">
-        <h2 class="profile-name">Artiom Maculetchi</h2>
-        <p class="profile-role">Junior Software Developer</p>
-        <ul class="status-list">
-          <li><img class="ico" src="images/icons/apply.png" alt=""> status: <span class="green">caut job part-time</span></li>
+        <h2>Artiom Maculetchi</h2>
+        <p class="rol">Junior Software Developer</p>
+        <ul class="lista-status">
+          <li><img class="ico" src="images/icons/apply.png" alt=""> status: <span class="verde">caut job part-time</span></li>
           <li><img class="ico" src="images/icons/database.png" alt=""> C# · SQL · HTML/CSS</li>
           <li><img class="ico" src="images/icons/locale.png" alt=""> invat limba japoneza</li>
           <li><img class="ico" src="images/icons/kworldclock.png" alt=""> Chisinau, Moldova</li>
@@ -60,42 +57,43 @@
         </div>
       </aside>
 
-      <!-- ========== CONTINUTUL PRINCIPAL ========== -->
-      <main class="content">
-        <h2 class="page-title">Contact</h2>
+      <!-- ===================== CONTINUTUL PAGINII ===================== -->
+      <main class="continut">
+        <h2>Contact</h2>                       <!-- titlul paginii -->
         <p>Ai un proiect, sau o oferta de job part-time? Scrie-mi!</p>
 
-        <div class="contact-grid">
+        <div class="grila-2">                  <!-- 2 coloane: stanga datele, dreapta formularul -->
 
-          <!-- Date de contact (fictive) -->
-          <section class="contact-info">
+          <!-- Coloana 1: date de contact (fictive) -->
+          <section>
             <h3><img class="ico" src="images/icons/kaddressbook.png" alt=""> Date de contact</h3>
-            <ul class="contact-list">
-              <li><span class="tag">E-mail</span> exemplu@portofoliu.md</li>
-              <li><span class="tag">Telefon</span> +373 600 00 000</li>
-              <li><span class="tag">Oras</span> Chisinau, Moldova</li>
-              <li><span class="tag">GitHub</span> github.com/utilizator</li>
-              <li><span class="tag">Program</span> dupa ore si in weekend</li>
+            <ul class="lista-contact">         <!-- lista fara buline -->
+              <li><span class="eticheta">E-mail</span> exemplu@portofoliu.md</li>
+              <li><span class="eticheta">Telefon</span> +373 600 00 000</li>
+              <li><span class="eticheta">Oras</span> Chisinau, Moldova</li>
+              <li><span class="eticheta">GitHub</span> github.com/utilizator</li>
+              <li><span class="eticheta">Program</span> dupa ore si in weekend</li>
             </ul>
           </section>
 
-          <!-- Formular de contact -->
+          <!-- Coloana 2: formularul -->
           <section>
             <h3><img class="ico" src="images/icons/email.png" alt=""> Trimite un mesaj</h3>
-            <form class="form" action="#" method="post">
-              <label for="nume">Nume</label>
-              <input type="text" id="nume" name="nume" placeholder="Numele tau" required>
+            <form action="#" method="post">    <!-- form = formular; method="post" = trimite datele ascuns -->
+
+              <label for="nume">Nume</label>   <!-- textul campului; for="nume" il leaga de campul cu id="nume" -->
+              <input type="text" id="nume" name="nume" placeholder="Numele tau" required> <!-- camp text; required = obligatoriu -->
 
               <label for="email">Adresa de e-mail</label>
-              <input type="email" id="email" name="email" placeholder="nume@exemplu.com" required>
+              <input type="email" id="email" name="email" placeholder="nume@exemplu.com" required> <!-- type="email" verifica sa contina @ -->
 
               <label for="subiect">Subiect</label>
               <input type="text" id="subiect" name="subiect" placeholder="Despre ce vrei sa vorbim?" required>
 
               <label for="mesaj">Mesaj</label>
-              <textarea id="mesaj" name="mesaj" placeholder="Scrie mesajul aici..." required></textarea>
+              <textarea id="mesaj" name="mesaj" placeholder="Scrie mesajul aici..." required></textarea> <!-- textarea = camp mare, pe mai multe randuri -->
 
-              <button type="submit" class="glossy-btn green">Expediaza</button>
+              <button type="submit" class="buton buton-verde">Expediaza</button> <!-- butonul care trimite formularul -->
             </form>
           </section>
 
@@ -104,14 +102,14 @@
 
     </div>
 
-    <!-- ========== SUBSOL ========== -->
-    <footer class="footer">
-      <img class="os-logo" src="images/icons/browser.png" alt="Glob pamantesc">
-      <img class="os-logo" src="images/win7.png" alt="Logo Windows 7">
-      <a class="glossy-btn" href="despre.html">Despre mine</a>
-      <a class="glossy-btn green" href="galerie.html">Proiecte</a>
-      <div class="tray">^  <img class="ico" src="images/icons/wifi.png" alt=""> <img class="ico" src="images/icons/cloud.png" alt=""> <span>RO</span></div>
-      <p class="copyright">© 2026 Artiom Maculetchi Realizat cu HTML si CSS</p>
+    <!-- ===================== SUBSOL (la fel pe toate paginile) ===================== -->
+    <footer class="subsol">
+      <img class="logo" src="images/icons/browser.png" alt="Glob pamantesc">
+      <img class="logo" src="images/win7.png" alt="Logo Windows 7">
+      <a class="buton" href="despre.html">Despre mine</a>
+      <a class="buton buton-verde" href="galerie.html">Proiecte</a>
+      <div class="tava">^ <img class="ico" src="images/icons/wifi.png" alt=""> <img class="ico" src="images/icons/cloud.png" alt=""> RO</div>
+      <p class="copyright">© 2026 Artiom Maculetchi · Realizat cu HTML si CSS</p>
     </footer>
 
   </div>
