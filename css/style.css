@@ -8,10 +8,7 @@
      #5ba22c  verde            - cuvinte evidentiate
      #2c4a63  albastru inchis  - textul obisnuit
 
-   Cum se scrie o culoare:
-     #2f7fc8              = cod hexazecimal (rosu, verde, albastru)
-     rgba(255,255,255,0.8) = rosu, verde, albastru + transparenta
-                             (1 = opac, 0 = complet transparent)
+   
 
    Efectul "lucios" Aero:
      linear-gradient(culoare1 50%, culoare2 50%)
@@ -22,100 +19,99 @@
 
 /* ---------- 1. REGULI GENERALE ---------- */
 
-* {                                          /* * = regula se aplica TUTUROR elementelor */
+* {                                          
   box-sizing: border-box;                    /* latimea include si padding-ul si bordura */
   margin: 0;                                 /* scoate spatiile exterioare puse automat de browser */
   padding: 0;                                /* scoate spatiile interioare puse automat de browser */
 }
 
-body {                                       /* body = toata pagina */
-  font-family: "Segoe UI", Arial, sans-serif; /* fontul din Windows Vista / 7 (Arial daca lipseste) */
-  font-size: 16px;                           /* marimea textului */
-  line-height: 1.6;                          /* distanta dintre randurile de text */
-  color: #2c4a63;                            /* culoarea textului: albastru inchis */
-  background-color: #7cc4f2;                 /* culoare de rezerva, daca nu se incarca imaginea */
-  background-image: url("../images/bg.jpg"); /* imaginea de fundal: cer si iarba */
-  background-size: cover;                    /* imaginea acopera tot ecranul */
-  background-attachment: fixed;              /* fundalul sta pe loc cand derulam pagina */
-  padding: 30px 15px;                        /* spatiu intre marginea ecranului si fereastra */
+body {                                       
+  font-family: "Segoe UI", Arial, sans-serif; 
+  font-size: 16px;                           
+  line-height: 1.6;                          
+  color: #2c4a63;                            
+  background-color: #7cc4f2;                 
+  background-image: url("../images/bg.jpg"); 
+  background-size: cover;                    
+  background-attachment: fixed;              
+  padding: 30px 15px;                        
 }
 
-img {                                        /* toate imaginile */
-  max-width: 100%;                           /* nu ies niciodata din chenarul lor */
+img {                                        
+  max-width: 100%;                           
 }
 
-ul, ol {                                     /* toate listele (cu buline si numerotate) */
-  padding-left: 25px;                        /* spatiu in stanga pentru buline / numere */
-  margin-bottom: 15px;                       /* spatiu sub lista */
+ul, ol {                                     
+  padding-left: 25px;                        
+  margin-bottom: 15px;                       
 }
 
-a {                                          /* toate linkurile */
-  color: #2f7fc8;                            /* culoare albastra */
+a {                                          
+  color: #2f7fc8;                            
 }
 
-a:hover {                                    /* :hover = cand punem mouse-ul pe link */
-  color: #5ba22c;                            /* linkul devine verde */
+a:hover {                                    
+  color: black;                            
 }
 
-.verde {                                     /* clasa pentru cuvintele evidentiate */
-  color: #5ba22c;                            /* text verde */
-  font-weight: bold;                         /* text ingrosat */
+.verde {                                     
+  color: #5ba22c;                            
+  font-weight: bold;                         
 }
 
-.ico {                                       /* pictogramele mici puse langa text */
-  height: 22px;                              /* inaltimea; latimea se potriveste singura */
-  vertical-align: middle;                    /* pictograma sta la mijlocul randului de text */
+.ico {                                       
+  height: 22px;                              
+  vertical-align: middle;                    
 }
 
 
 /* ---------- 2. FEREASTRA (chenarul mare de sticla) ---------- */
 
-.fereastra {                                 /* chenarul care contine tot site-ul */
-  max-width: 1100px;                         /* nu se face mai lata de 1100px */
-  margin: 0 auto;                            /* auto = fereastra e centrata pe ecran */
-  padding: 0 14px 14px;                      /* spatiu interior: sus 0, stanga-dreapta 14px, jos 14px */
-  background-color: rgba(214, 236, 255, 0.6); /* albastru deschis semi-transparent */
-  backdrop-filter: blur(10px);               /* estompeaza fundalul din spate = efect de sticla */
-  border: 1px solid white;                   /* bordura subtire alba */
-  border-radius: 14px;                       /* colturi rotunjite */
-  box-shadow: 0 15px 40px rgba(0, 40, 90, 0.5); /* umbra sub fereastra (jos 15px, estompare 40px) */
+.fereastra {                                 
+  max-width: 1100px;                         
+  margin: 0 auto;                            
+  padding: 0 14px 14px;                      
+  background-color: rgba(214, 236, 255, 0.5); 
+  backdrop-filter: blur(10px);               
+  border: 1px solid white;                   
+  border-radius: 14px;                       
 }
 
 
 /* ---------- 3. BARA DE TITLU (numele site-ului si butoanele - □ X) ---------- */
 
-.bara-titlu {                                /* randul de sus al ferestrei */
-  display: flex;                             /* flex = elementele stau unul langa altul */
-  justify-content: space-between;            /* numele in stanga, butoanele in dreapta */
-  align-items: center;                       /* elementele sunt centrate pe verticala */
-  height: 40px;                              /* inaltimea randului */
+.bara-titlu {                                /*randul de sus al ferestrei*/
+  display: flex;                             /* adica stau unu langa altu */
+  justify-content: space-between;            /* numele in stanga si butoanele in dreapta */
+  align-items: center;                       
+  height: 40px;                              
 }
 
 .bara-titlu h1 {                             /* numele site-ului */
-  font-size: 16px;                           /* text mic, ca titlul unei ferestre */
-  font-weight: normal;                       /* fara ingrosare */
-  color: #3d5f7c;                            /* gri-albastru */
+  font-size: 16px;                           
+  font-weight: normal;                       
+  color: #3d5f7c;                            
 }
 
-.butoane-fereastra span {                    /* butoanele decorative - si □ */
-  display: inline-block;                     /* ca sa le putem da latime si inaltime */
-  width: 30px;                               /* latimea butonului */
-  height: 20px;                              /* inaltimea butonului */
-  font-size: 12px;                           /* marimea simbolului */
+.butoane-fereastra span {                    /* butoanele decorative inchide minimise*/
+  display: inline-block;                     /* ca sa le pot da latime si inaltime */
+  width: 30px;                               
+  height: 20px;                              
+  font-size: 12px;                           
   line-height: 18px;                         /* centreaza simbolul pe verticala */
   text-align: center;                        /* centreaza simbolul pe orizontala */
-  background: linear-gradient(white 50%, #d3e0ec 50%); /* efect lucios (vezi sus) */
-  border: 1px solid #6f8aa3;                 /* bordura gri-albastra */
+  background: linear-gradient(white 50%, #d3e0ec 50%); 
+  border: 1px solid #6f8aa3;                 
 }
 
-.butoane-fereastra .inchide {                /* butonul X (inchide) */
-  width: 46px;                               /* mai lat decat celelalte */
+.butoane-fereastra .inchide {                /* butonul X */
+  width: 46px;                               
   color: white;                              /* X alb */
   background: linear-gradient(#ef8a72 50%, #c8401f 50%); /* rosu lucios */
 }
 
-.butoane-fereastra .inchide:hover {          /* butonul X cand punem mouse-ul pe el */
-  background: #e0482b;                       /* devine rosu aprins */
+.butoane-fereastra .inchide:hover {          
+  background: #e0482b;                       
 }
 
 
@@ -123,37 +119,38 @@ a:hover {                                    /* :hover = cand punem mouse-ul pe 
 
 .bara-adresa {                               /* randul cu sagetile si adresa paginii */
   display: flex;                             /* elementele stau pe un rand */
-  align-items: center;                       /* centrate pe verticala */
+  align-items: center;                       
   gap: 10px;                                 /* spatiu de 10px intre elemente */
-  padding-bottom: 10px;                      /* spatiu sub rand */
+  padding-bottom: 10px;                      
 }
 
 .buton-rotund {                              /* sagetile inapoi / inainte */
-  width: 44px;                               /* latime */
-  height: 44px;                              /* inaltime egala cu latimea */
+  width: 44px;                               
+  height: 44px;                              
   flex-shrink: 0;                            /* nu se micsoreaza pe ecrane mici */
   border-radius: 50%;                        /* 50% = cerc perfect */
-  background: linear-gradient(#8cc4ff 50%, #1f5fc4 50%); /* albastru lucios */
-  border: 2px solid #0b2f73;                 /* bordura albastru inchis */
+  background: linear-gradient(#8cc4ff 50%, #1f5fc4 50%); 
+  border: 2px solid #0b2f73;                 
   color: white;                              /* sageata alba */
-  font-size: 24px;                           /* sageata mare */
+  font-size: 24px;
+  font-weight: bold;                           
   line-height: 38px;                         /* centreaza sageata pe verticala */
-  text-align: center;                        /* centreaza sageata pe orizontala */
-  text-decoration: none;                     /* fara linia de sub link */
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);  /* umbra mica sub buton */
+  text-align: center;                        
+  text-decoration: none;                     
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);  
 }
 
 .buton-rotund:hover {                        /* sageata cand punem mouse-ul pe ea */
-  box-shadow: 0 0 12px #6fd0ff;              /* straluceste albastru in jur */
+  box-shadow: 0 0 12px #6fd0ff;              
 }
 
 .adresa {                                    /* caseta cu "Portofoliu > Acasa" */
   flex: 1;                                   /* ocupa tot spatiul ramas pe rand */
-  padding: 6px 14px;                         /* spatiu in interiorul casetei */
-  background-color: white;                   /* fundal alb */
-  border: 1px solid #8fb1cf;                 /* bordura albastra */
-  border-radius: 4px;                        /* colturi putin rotunjite */
-  color: #5b7894;                            /* text gri-albastru */
+  padding: 6px 14px;                         /* interiuru casetei */
+  background-color: white;                   
+  border: 1px solid #8fb1cf;                 
+  border-radius: 4px;                        
+  color: #5b7894;                            
 }
 
 
@@ -170,12 +167,12 @@ a:hover {                                    /* :hover = cand punem mouse-ul pe 
 
 .meniu a {                                   /* fiecare tab */
   display: block;                            /* linkul se comporta ca o cutie cu dimensiuni */
-  width: 150px;                              /* toate tab-urile au aceeasi latime */
+  width: 150px;                              
   padding: 8px 15px;                         /* spatiu in interiorul tab-ului */
-  color: #2f5d86;                            /* text albastru */
-  text-decoration: none;                     /* fara linia de sub link */
-  background: linear-gradient(white 50%, #e1effb 50%); /* efect lucios deschis */
-  border: 1px solid #9dbcd8;                 /* bordura albastru deschis */
+  color: #2f5d86;                            /* pt text*/
+  text-decoration: none;                     
+  background: linear-gradient(white 50%, #e1effb 50%); 
+  border: 1px solid #9dbcd8;                 
   border-bottom: none;                       /* fara bordura jos (se lipeste de continut) */
   border-radius: 8px 8px 0 0;                /* rotunjit doar sus: stanga, dreapta */
 }
@@ -223,40 +220,40 @@ a:hover {                                    /* :hover = cand punem mouse-ul pe 
 
 .bara-laterala h2 {                          /* numele meu */
   font-size: 28px;                           /* text mare */
-  font-weight: normal;                       /* fara ingrosare */
-  color: #5d6f7e;                            /* gri */
+  font-weight: normal;                       
+  color: #5d6f7e;                            
 }
 
 .rol {                                       /* "Junior Software Developer" */
-  font-size: 18px;                           /* text mediu */
-  color: #5ba22c;                            /* verde */
+  font-size: 18px;                           
+  color: #5ba22c;                            
   margin-bottom: 12px;                       /* spatiu sub el */
 }
 
 .lista-status {                              /* lista cu statusul, limbajele, orasul */
-  list-style: none;                          /* fara buline (avem pictograme) */
-  padding-left: 0;                           /* fara spatiul pentru buline */
-  text-align: left;                          /* textul aliniat la stanga */
+  list-style: none;                          /* fara buline ca am pictograme */
+  padding-left: 0;                           
+  text-align: left;                          
 }
 
 .lista-status li {                           /* fiecare rand din lista */
   padding: 6px 0;                            /* spatiu sus si jos */
-  border-bottom: 1px dashed #c9dcec;         /* linie punctata sub fiecare rand */
+  border-bottom: 1px solid #c9dcec;         /* linie punctata sub fiecare rand */
 }
 
 .social {                                    /* randul cu cele 3 butoane rotunde */
   display: flex;                             /* butoanele stau pe un rand */
-  justify-content: center;                   /* centrate */
+  justify-content: center;                   
   gap: 12px;                                 /* spatiu intre ele */
-  margin-top: 20px;                          /* spatiu deasupra */
+  margin-top: 20px;                          
 }
 
 .social a {                                  /* fiecare buton rotund */
-  display: flex;                             /* flex ca sa putem centra pictograma */
+  display: flex;                             /* flex ca sa pot centra pictograma */
   justify-content: center;                   /* pictograma centrata pe orizontala */
-  align-items: center;                       /* pictograma centrata pe verticala */
-  width: 54px;                               /* latime */
-  height: 54px;                              /* inaltime */
+  align-items: center;                       /* si verticala */
+  width: 54px;                               
+  height: 54px;                              
   border-radius: 50%;                        /* cerc */
   background: linear-gradient(#d7f0ff 50%, #8aaeea 50%); /* albastru lucios */
   border: 2px solid white;                   /* rama alba */
@@ -279,15 +276,15 @@ a:hover {                                    /* :hover = cand punem mouse-ul pe 
 }
 
 .continut h2 {                               /* titlul paginii (ex: "Bun venit!") */
-  font-size: 36px;                           /* text foarte mare */
-  font-weight: normal;                       /* fara ingrosare */
+  font-size: 36px;                           
+  font-weight: normal;                       
   color: #6aa84f;                            /* verde */
   margin-bottom: 14px;                       /* spatiu sub titlu */
 }
 
 .continut h3 {                               /* titlurile sectiunilor */
-  font-size: 22px;                           /* text mare */
-  font-weight: normal;                       /* fara ingrosare */
+  font-size: 22px;                           
+  font-weight: normal;                       
   color: #2f7fc8;                            /* albastru */
   margin: 24px 0 10px;                       /* spatiu: sus 24px, jos 10px */
 }
@@ -439,7 +436,7 @@ input, textarea {                            /* campurile in care scriem */
   margin-bottom: 8px;                        /* spatiu sub camp */
   font-family: inherit;                      /* acelasi font ca restul paginii */
   font-size: 15px;                           /* marimea textului scris */
-  border: 1px solid #8fb1cf;                 /* bordura albastra */
+  border: 1px solid #8fb1cf;                 
   border-radius: 4px;                        /* colturi putin rotunjite */
 }
 
@@ -473,9 +470,12 @@ textarea {                                   /* campul mare pentru mesaj */
   box-shadow: 0 0 12px #78c8ff;              /* straluceste albastru */
 }
 
-form .buton {                                /* butonul din formular */
-  align-self: flex-start;                    /* nu se intinde pe toata latimea */
+form .buton-container {                                /* butonul din formular */
+  align-self: flex-start;
+  display: flex; 
+  gap:10px;                   /* nu se intinde pe toata latimea */
 }
+
 
 
 /* ---------- 13. SUBSOLUL (footer) ---------- */
@@ -488,7 +488,7 @@ form .buton {                                /* butonul din formular */
   margin-top: 12px;                          /* spatiu deasupra */
   padding: 10px 18px;                        /* spatiu in interior */
   background-color: rgba(255, 255, 255, 0.8); /* alb semi-transparent */
-  border: 1px solid #9dbcd8;                 /* bordura */
+  border: 1px solid #9dbcd8;                 
   border-radius: 10px;                       /* colturi rotunjite */
 }
 

@@ -1,29 +1,29 @@
-<!DOCTYPE html>                                <!-- spune browserului ca e un document HTML5 -->
-<html lang="ro">                               <!-- inceputul paginii; limba paginii este romana -->
-<head>                                         <!-- informatii despre pagina (nu se vad pe ecran) -->
-  <meta charset="UTF-8">                       <!-- codificarea textului -->
+<!DOCTYPE html>                                
+<html lang="ro">                               
+<head>                                         
+  <meta charset="UTF-8">                       
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- pagina se adapteaza la telefon -->
-  <title>Contact | Aero Portfolio</title>      <!-- textul din tab-ul browserului -->
-  <link rel="stylesheet" href="css/style.css"> <!-- acelasi fisier CSS extern ca la toate paginile -->
+  <title>Contact | Aero Portfolio</title>      
+  <link rel="stylesheet" href="css/style.css"> 
 </head>
 <body>
 
   <div class="fereastra">                      <!-- chenarul de sticla -->
 
-    <!-- ===================== ANTET (la fel pe toate paginile) ===================== -->
+    <!-- ANTETTT-->
     <header>
       <div class="bara-titlu">
         <h1>Aero Portfolio Maculetchi Artiom</h1>
         <div class="butoane-fereastra">
-          <span>&#8211;</span>
-          <span>&#9633;</span>
-          <span class="inchide">&#10005;</span>
+          <span>-</span>
+          <span>▢</span>
+          <span class="inchide">x</span>
         </div>
       </div>
 
       <div class="bara-adresa">
-        <a class="buton-rotund" href="galerie.html" title="Pagina anterioara">&#8592;</a> <!-- inapoi la Galerie -->
-        <a class="buton-rotund" href="index.html" title="Pagina urmatoare">&#8594;</a>   <!-- inainte la Acasa -->
+        <a class="buton-rotund" href="galerie.html" title="Pagina anterioara"><</a> <!-- inapoi la Galerie -->
+        <a class="buton-rotund" href="index.html" title="Pagina urmatoare">></a>   <!-- inainte la Acasa -->
         <div class="adresa">Portofoliu > Contact</div>
       </div>
 
@@ -39,9 +39,9 @@
 
     <div class="pagina">
 
-      <!-- ===================== BARA LATERALA (la fel pe toate paginile) ===================== -->
+      <!--Bara laterala WOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOo-->
       <aside class="bara-laterala">
-        <img class="avatar" src="images/avatar.jpg" alt="Avatar de profil">
+        <a href="index.html"><img class="avatar" src="images/avatar.jpg" alt="Avatar de profil"></a>
         <h2>Artiom Maculetchi</h2>
         <p class="rol">Junior Software Developer</p>
         <ul class="lista-status">
@@ -57,14 +57,14 @@
         </div>
       </aside>
 
-      <!-- ===================== CONTINUTUL PAGINII ===================== -->
+      <!--Continutul paginii 2xWOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO-->
       <main class="continut">
         <h2>Contact</h2>                       <!-- titlul paginii -->
         <p>Ai un proiect, sau o oferta de job part-time? Scrie-mi!</p>
 
-        <div class="grila-2">                  <!-- 2 coloane: stanga datele, dreapta formularul -->
+        <div class="grila-2">                  <!-- 2 coloane stanga datele dreapta formularul -->
 
-          <!-- Coloana 1: date de contact (fictive) -->
+          <!-- Coloana 1 e date de contact false ca nu vreau sa le pun public pe github ))))-->
           <section>
             <h3><img class="ico" src="images/icons/kaddressbook.png" alt=""> Date de contact</h3>
             <ul class="lista-contact">         <!-- lista fara buline -->
@@ -76,13 +76,13 @@
             </ul>
           </section>
 
-          <!-- Coloana 2: formularul -->
+          <!-- Coloana 2 e formularul -->
           <section>
             <h3><img class="ico" src="images/icons/email.png" alt=""> Trimite un mesaj</h3>
-            <form action="#" method="post">    <!-- form = formular; method="post" = trimite datele ascuns -->
+            <form action="#" method="post">    <!-- method="post" = trimite datele ascuns -->
 
-              <label for="nume">Nume</label>   <!-- textul campului; for="nume" il leaga de campul cu id="nume" -->
-              <input type="text" id="nume" name="nume" placeholder="Numele tau" required> <!-- camp text; required = obligatoriu -->
+              <label for="nume">Nume</label>   <!-- textul campului for="nume" il leaga de campul cu id="nume" -->
+              <input type="text" id="nume" name="nume" placeholder="Numele tau" required> <!-- camp text carei required -->
 
               <label for="email">Adresa de e-mail</label>
               <input type="email" id="email" name="email" placeholder="nume@exemplu.com" required> <!-- type="email" verifica sa contina @ -->
@@ -91,9 +91,12 @@
               <input type="text" id="subiect" name="subiect" placeholder="Despre ce vrei sa vorbim?" required>
 
               <label for="mesaj">Mesaj</label>
-              <textarea id="mesaj" name="mesaj" placeholder="Scrie mesajul aici..." required></textarea> <!-- textarea = camp mare, pe mai multe randuri -->
-
+              <textarea id="mesaj" name="mesaj" placeholder="Scrie mesajul aici..." required></textarea> <!-- textarea e camp mare pe mai multe randuri -->
+              <div class="buton-container"> 
               <button type="submit" class="buton buton-verde">Expediaza</button> <!-- butonul care trimite formularul -->
+              <button type="reset" class="buton buton-verde">Reseteaza</button>
+              </div>
+              
             </form>
           </section>
 
@@ -102,7 +105,7 @@
 
     </div>
 
-    <!-- ===================== SUBSOL (la fel pe toate paginile) ===================== -->
+    <!-- Footeryay -->
     <footer class="subsol">
       <img class="logo" src="images/icons/browser.png" alt="Glob pamantesc">
       <img class="logo" src="images/win7.png" alt="Logo Windows 7">
